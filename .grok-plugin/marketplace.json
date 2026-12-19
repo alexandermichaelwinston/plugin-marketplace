@@ -505,6 +505,18 @@
         "name": "Salesforce, Inc.",
         "url": "https://www.tableau.com"
       }
+    },
+    {
+      "name": "clipfabulous",
+      "description": "Create viral images, cinematic clips, and short-form creative with ClipFabulous. Sign in with a ClipFabulous account to generate and edit media, quote credit costs, and retrieve saved creations through the hosted MCP server.",
+      "category": "media",
+      "source": {
+        "type": "local",
+        "path": "./external_plugins/clipfabulous"
+      },
+      "homepage": "https://clipfabulous.com",
+      "keywords": ["clipfabulous", "clipfabulous mcp", "clipfabulous images", "clipfabulous video"],
+      "domains": ["clipfabulous.com"]
     }
   ]
 }
